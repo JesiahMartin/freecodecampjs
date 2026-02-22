@@ -16,3 +16,12 @@ let _wowUnderScore;
 let $moneySign;
 
 
+//variable can be started with underscore and $ apparently
+
+
+let newAge;
+console.log(newAge);
+newAge = 23;
+console.log(newAge);
+
+//showing let allows for changing of variable values...
