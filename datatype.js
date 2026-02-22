@@ -16,3 +16,5 @@ console.log(33.5);
 console.log("This is a string");
 
 console.log("Hello, world)");
+
+console.log('single quotes too');
