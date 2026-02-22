@@ -11,3 +11,8 @@ console.log(33.5);
 //floating and real numbers...
 
 //also notice the console.log
+
+
+console.log("This is a string");
+
+console.log("Hello, world;)");
