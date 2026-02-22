@@ -3,7 +3,16 @@
 
 //object
 
-let age;
 let holder;
 
 //these are currently undefined
+
+let age = 25;
+
+
+console.log(age);
+
+let _wowUnderScore;
+let $moneySign;
+
+
