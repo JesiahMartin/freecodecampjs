@@ -22,3 +22,7 @@ let str2 = "World";
 
 let str3 = str1.concat(str2);
 console.log(str3);
+
+/*
+Initializing strings with 'hello world" or "hello world' throws an erro
+*/

@@ -18,3 +18,8 @@ console.log("This is a string");
 console.log("Hello, world)");
 
 console.log('single quotes too');
+
+/*
+Redeclaring const after assigning
+a value will throw an error
+*/
